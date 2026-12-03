@@ -1,0 +1,38 @@
+[
+  {
+    "coin": "CYBER",
+    "entry": "",
+    "type": "Long Term",
+    "res": "TP Hit",
+    "pnl": "17%",
+    "profit": "",
+    "rowColor": ""
+  },
+  {
+    "coin": "ERA",
+    "entry": "",
+    "type": "Short Term",
+    "res": "TP Hit",
+    "pnl": "7%",
+    "profit": "",
+    "rowColor": ""
+  },
+  {
+    "coin": "ZEC",
+    "entry": "",
+    "type": "Long Term",
+    "res": "TP Hit",
+    "pnl": "12%",
+    "profit": "",
+    "rowColor": ""
+  },
+  {
+    "coin": "ERA",
+    "entry": "",
+    "type": "Short Term",
+    "res": "TP Hit",
+    "pnl": "8%",
+    "profit": "",
+    "rowColor": ""
+  }
+]
