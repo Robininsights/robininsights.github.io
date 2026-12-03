@@ -1,0 +1,72 @@
+[
+  {
+    "res": "TP Hit",
+    "entry": "",
+    "profit": "1:1",
+    "pnl": "177%",
+    "dir": "Short",
+    "coin": "AGT",
+    "rowColor": "",
+    "lev": "10x"
+  },
+  {
+    "coin": "BTC",
+    "res": "SL Hit",
+    "profit": "X",
+    "entry": "",
+    "lev": "50x",
+    "rowColor": "",
+    "dir": "Long",
+    "pnl": "-372%"
+  },
+  {
+    "coin": "ETH",
+    "res": "SL Hit",
+    "profit": "X",
+    "entry": "",
+    "pnl": "-40%",
+    "dir": "Long",
+    "lev": "20x",
+    "rowColor": ""
+  },
+  {
+    "res": "TP Hit",
+    "profit": "1:2",
+    "coin": "BTC",
+    "dir": "Short",
+    "pnl": "400%",
+    "entry": "",
+    "rowColor": "",
+    "lev": "50x"
+  },
+  {
+    "profit": "1:1",
+    "lev": "50x",
+    "pnl": "312%",
+    "dir": "Short",
+    "res": "TP Hit",
+    "rowColor": "",
+    "coin": "BTC",
+    "entry": ""
+  },
+  {
+    "dir": "Short",
+    "pnl": "200%",
+    "rowColor": "",
+    "entry": "",
+    "coin": "SKYAI",
+    "lev": "10x",
+    "res": "TP Hit",
+    "profit": "1:2"
+  },
+  {
+    "profit": "1:2",
+    "pnl": "183%",
+    "dir": "Long",
+    "coin": "ERA",
+    "rowColor": "",
+    "lev": "20x",
+    "res": "TP Hit",
+    "entry": ""
+  }
+]
